@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --color-surface: #faf9fc;
+  --color-surface-raised: #ffffff;
+  --color-ink: #1e1b2e;
+  --color-ink-soft: #635f77;
+  --color-indigo: #5b21b6;
+  --color-indigo-dark: #4c1d95;
+  --color-green: #16a34a;
+  --color-green-soft: #dcfce7;
+  --color-amber: #b45309;
+  --color-amber-soft: #fef3c7;
+  --color-line: #e6e3ee;
+}
+
+@theme inline {
+  --color-surface: var(--color-surface);
+  --color-surface-raised: var(--color-surface-raised);
+  --color-ink: var(--color-ink);
+  --color-ink-soft: var(--color-ink-soft);
+  --color-indigo: var(--color-indigo);
+  --color-indigo-dark: var(--color-indigo-dark);
+  --color-green: var(--color-green);
+  --color-green-soft: var(--color-green-soft);
+  --color-amber: var(--color-amber);
+  --color-amber-soft: var(--color-amber-soft);
+  --color-line: var(--color-line);
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", "SF Mono", Menlo, Consolas, monospace;
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
